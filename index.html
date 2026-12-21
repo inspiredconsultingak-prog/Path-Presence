@@ -60,6 +60,10 @@ section{padding:72px 0}
 .step-num{width:46px;height:46px;margin:0 auto 16px;border-radius:50%;border:1px solid var(--mauve);color:var(--mauve);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:20px}
 .step h3{font-size:24px;margin-bottom:8px}
 .step p{color:rgba(67,48,46,.84)}
+.price{font-family:Georgia,serif;font-size:44px;line-height:1.1;margin:8px 0 4px}
+.price-note{color:var(--mauve);font-weight:600;margin-bottom:14px}
+.pricing{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:860px;margin:0 auto}
+@media(max-width:760px){.pricing{grid-template-columns:1fr}}
 .faq{max-width:780px;margin:0 auto}
 details{border-top:1px solid var(--line);padding:22px 4px}
 details:last-child{border-bottom:1px solid var(--line)}
@@ -91,7 +95,7 @@ footer .brand-name{color:var(--cocoa);margin-bottom:10px}
       <span><span class="brand-name">Path <em>&amp;</em> Presence</span><span class="brand-sub" style="display:block">Integration &amp; coaching</span></span>
     </a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#support">Support</a><a href="#about">About</a><a href="#faq">FAQ</a>
+      <a href="#support">Support</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#faq">FAQ</a>
       <a class="btn" href="#book">Book a free call</a>
     </nav>
   </div>
@@ -145,7 +149,21 @@ footer .brand-name{color:var(--cocoa);margin-bottom:10px}
         <h2>A fellow mom, walking this path too.</h2>
         <p>I have been in the plant medicine space for 15 years, and much of my own healing has come through this work. As a new mom, I know how tender it can be to heal while raising a family.</p>
         <p>My heart and specialty are women and new mothers, including the generational patterns we are ready to soften and change. That focus is an emphasis, not a boundary: if you are seeking integration or microdosing support, you are welcome here too. I offer sliding-scale and low-cost support, because care should be reachable.</p>
+        <p><strong>Credentials, clearly:</strong> I am an LMFT in training, seeking licensure. I have finished my coursework and am completing my practicum hours. I am not yet a licensed therapist, and Path &amp; Presence offers coaching and integration support, not psychotherapy.</p>
         <a class="btn" href="#book">Start with a free call</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Pricing</h2>
+        <p>Clear and simple, so you can decide without a sales call. Sliding scale is available, just ask.</p>
+      </div>
+      <div class="pricing">
+        <article class="card"><div class="dot"></div><h3>Individual session</h3><div class="price">$95</div><div class="price-note">55 minutes</div><p>Coaching, integration, or microdosing support, focused on where you are right now.</p></article>
+        <article class="card"><div class="dot"></div><h3>Microdosing protocol</h3><div class="price">$480</div><div class="price-note">6 weeks</div><p>Guided support across six weeks, from intention and preparation through tracking and integration. No substances provided.</p></article>
       </div>
     </div>
   </section>
@@ -165,9 +183,9 @@ footer .brand-name{color:var(--cocoa);margin-bottom:10px}
     <div class="wrap">
       <div class="section-head"><h2>Questions</h2></div>
       <div class="faq">
-        <details><summary>Is this therapy?</summary><p>No. Path &amp; Presence offers integration coaching, not therapy, diagnosis, or medical care. If you need clinical or medical support, I will encourage you to work with a licensed provider as well.</p></details>
+        <details><summary>Is this therapy?</summary><p>No. I am an LMFT in training, seeking licensure, and I am not yet a licensed therapist. Path &amp; Presence offers coaching and integration support, not psychotherapy, diagnosis, or medical care. If you need clinical or medical support, I will encourage you to work with a licensed provider as well.</p></details>
         <details><summary>Do you provide plant medicine?</summary><p>No. I do not provide, sell, or administer any substances. My work is preparation and integration support around your own experience.</p></details>
-        <details><summary>What does sliding scale mean?</summary><p>Support is offered on a sliding scale, with low-cost options, so cost is less of a barrier. We can talk through what works on a free call.</p></details>
+        <details><summary>What does sliding scale mean?</summary><p>Sessions are $95 for 55 minutes and the 6-week microdosing protocol is $480. Sliding scale is also available, with low-cost options, so cost is less of a barrier. We can talk through what works on a free call.</p></details>
         <details><summary>Do I have to microdose, or use plant medicine at all?</summary><p>No. Many women come for coaching around postpartum, PMDD, menopause, or motherhood with no plant medicine involved. If you are curious but not ready, we can simply talk it through, with no pressure either way.</p></details>
         <details><summary>I am a man, or I am not a mom. Can we still work together?</summary><p>Yes. Women, postpartum, PMDD, and menopause are my specialty, not my only clients. I offer integration and microdosing support to adults of any gender who want practical, grounded guidance.</p></details>
       </div>
@@ -190,7 +208,7 @@ footer .brand-name{color:var(--cocoa);margin-bottom:10px}
   <div class="wrap">
     <div class="brand-name">Path <span style="color:#7A5A63">&amp;</span> Presence</div>
     <div>Coaching · Integration · Microdosing support</div>
-    <p>Coaching is not therapy or medical care, and does not provide psychedelic substances.<br>If you are in crisis, please contact emergency services or a crisis line in your country.</p>
+    <p>Lee is an LMFT in training, seeking licensure, and is not yet a licensed therapist. Coaching is not psychotherapy or medical care, and does not provide psychedelic substances.<br>If you are in crisis, please contact emergency services or a crisis line in your country.</p>
   </div>
 </footer>
 </body>
